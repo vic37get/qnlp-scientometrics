@@ -19,6 +19,3 @@ Este repositório sustenta uma análise cientométrica e bibliométrica em larga
 - Produção científica por país
 - Coocorrência de palavras-chave e estrutura temática
 
-## Autor
-
-Victor Ribeiro da Silva. Contato pelo [LinkedIn](https://www.linkedin.com/in/victor-ribeiro-silvaa), pelo [Lattes](http://lattes.cnpq.br/6661209653139694) e pelo [Google Scholar](https://scholar.google.com/citations?user=lhph1dcAAAAJ&hl=pt-BR).
